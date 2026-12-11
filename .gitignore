@@ -1,0 +1,18 @@
+# Windows and editor files
+Thumbs.db
+Desktop.ini
+.vscode/
+*.tmp
+*.log
+
+# Credentials and private material
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+.env
+.env.*
+
+# Local-only exports / transient files
+reports/*_working.*
